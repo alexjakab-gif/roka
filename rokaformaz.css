@@ -1,0 +1,73 @@
+body{
+    background-color:#613d19;
+    line-height: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header{
+    background-image: url(./fox_bg.jpg);
+    height: 450px;
+    background-position: center;
+    background-size: cover; 
+    background-repeat: no-repeat;
+}
+
+main{
+    width: 80%;
+    margin: auto;
+    background-color: rgba(216, 169, 81, 0.8);
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+h1{
+    margin: 0;
+    padding-top: 300px;
+    text-align: center;
+    color: tan;
+    font-size: 5em;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    text-shadow: 3px 5px black;
+}
+
+p{
+    text-indent: 15px;
+    text-align: justify;
+}
+
+h2{
+    font-variant: small-caps;
+}
+
+.keret{
+    border: 5px double black;
+   
+}
+
+i{
+    color: rgb(63, 5, 3);
+}
+
+div{
+    margin: 0 auto;
+    width: 600px;
+    display: block;
+}
+
+.labnyom{
+    width: 450px;
+    margin-right: 100px;
+    float: right;
+}
+
+a{
+    color: maroon;
+    text-decoration: none;
+    display: block;
+    text-align: right;
+    font-style: italic;
+    font-size: 0.8em;
+}
